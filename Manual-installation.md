@@ -32,5 +32,4 @@
      name database`.
    * For TeX Live on Linux or Mac, execute in a terminal `sudo texhash`.
 4. Add `\usepackage{highlightlatex}` to your `.tex` file.
-5. For usage of this package, consult the demo files, or read the
-   documentation below.
+5. For usage of this package, consult the manual and demo's.
